@@ -1,0 +1,35 @@
+@import "leaflet/dist/leaflet.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: #f7f8fa;
+  color: #1f2933;
+}
+
+input,
+select,
+textarea {
+  outline: none;
+}
+
+.leaflet-container {
+  min-height: 100%;
+  width: 100%;
+}
+
+.restaurant-map-marker {
+  align-items: center;
+  background: #256f5b;
+  border: 2px solid #ffffff;
+  border-radius: 999px;
+  box-shadow: 0 6px 16px rgb(15 23 42 / 0.25);
+  color: #ffffff;
+  display: flex;
+  font-size: 14px;
+  height: 28px;
+  justify-content: center;
+  width: 28px;
+}

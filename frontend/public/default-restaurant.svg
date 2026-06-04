@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Varsayilan restoran gorseli</title>
+  <desc id="desc">Sade restoran masasi ve tabak illustrasyonu</desc>
+  <rect width="1200" height="800" fill="#f7f8fa"/>
+  <rect x="0" y="520" width="1200" height="280" fill="#dce7e4"/>
+  <rect x="150" y="470" width="900" height="70" rx="8" fill="#9b6b43"/>
+  <rect x="220" y="535" width="56" height="190" rx="12" fill="#765236"/>
+  <rect x="924" y="535" width="56" height="190" rx="12" fill="#765236"/>
+  <circle cx="600" cy="430" r="145" fill="#ffffff" stroke="#cbd5df" stroke-width="12"/>
+  <circle cx="600" cy="430" r="82" fill="#f2f5f7" stroke="#d7dde5" stroke-width="8"/>
+  <path d="M360 240h28v300h-28z" fill="#64748b"/>
+  <path d="M338 240h72v26h-72z" fill="#64748b"/>
+  <path d="M812 230c52 0 94 42 94 94v216h-32V408h-124v132h-32V324c0-52 42-94 94-94z" fill="#64748b"/>
+  <circle cx="812" cy="324" r="58" fill="#f7f8fa"/>
+  <path d="M525 430c38-34 112-34 150 0-20 36-130 36-150 0z" fill="#0f766e"/>
+  <path d="M520 356h160c-10-54-42-90-80-90s-70 36-80 90z" fill="#0f766e"/>
+  <rect x="455" y="610" width="290" height="26" rx="13" fill="#ffffff"/>
+  <text x="600" y="690" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#1f2933">Restoran Gorseli</text>
+</svg>
